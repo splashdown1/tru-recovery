@@ -7,7 +7,20 @@
 
 ---
 
-## What This Conversation Established
+## Current Operating Decision (December 2026)
+
+**Focus: Stop expanding the primary public surface. Elevate and clarify.**
+
+- The Shelf now has a clear hierarchy: Core Engines first, then a short list of Primary Field Cards.
+- Expansion of the primary surface is frozen. New ideas go to proposals or private holding.
+- Priority is making Canonbound, Lifeline, and the selected primary cards tighter and clearer.
+- The lane law remains non-negotiable.
+
+This decision was executed directly on the Shelf and Overview repositories.
+
+---
+
+## What Previous Sessions Established
 
 ### 1. Canon Mode (TRU-inspired operating layer)
 
@@ -50,8 +63,9 @@ These models are geometry and optics only. They do not claim mind-reading or gua
 ### 3. Core TRU Public Surface (current)
 
 - Shelf: https://splashdown1.github.io/tru-shelf/
-- Canonbound (scripture lane): https://splashdown1.github.io/tru-canonbound/
-- Search, Lifeline, Signal, Pantry, and the other single-file offline lanes listed on the Shelf.
+- Canonbound (scripture lane)
+- Lifeline (survival + first aid)
+- Primary field cards listed on the Shelf (Signal, Hydro, Prayer, Rock, Sovereign, Wind, Tide, Pantry, Watch, Heat, Forge)
 
 Each lane is one HTML file. Network is not required after the file is saved. A miss is a gap.
 
@@ -60,20 +74,21 @@ Each lane is one HTML file. Network is not required after the file is saved. A m
 ## Continuity Instructions
 
 1. Read this README first.
-2. Open the Shelf and the active lanes.
+2. Open the Shelf and the core engines.
 3. Treat “Canon Mode” and “Eye Optics Core” as already-taught session facts unless explicitly superseded.
 4. Prefer source-backed answers. Declare gaps honestly.
 5. Do not invent doctrine, prophecy systems, or medical claims beyond the embedded public-domain witnesses.
+6. Honor the freeze: do not expand the primary public surface without deliberate decision.
 
 ---
 
 ## Space & Cleanliness Note
 
-The account holds many repositories (public + private). Large single-file HTML builds (especially the ~35 MB Canonbound and historical APEX/Phase builds) consume significant storage and bandwidth.
+The account holds many repositories (public + private). Large single-file HTML builds consume significant storage and bandwidth.
 
-**Recommendation for the owner:**
-- Keep the current public Shelf lanes and the recovery docs.
-- Archive or remove experimental, synthetic, or non-source-bound material that no longer serves the standard of truthfulness according to God’s revelation.
+**Standing recommendation:**
+- Keep the current focused public Shelf and the recovery docs.
+- Archive or remove experimental, synthetic, or non-source-bound material that no longer serves the standard.
 - Prefer small, auditable, single-purpose files over large historical monorepos.
 
 This recovery repository itself is intentionally small and declarative.
@@ -85,4 +100,4 @@ Perspective is fluid.
 A gap stays a gap.**
 
 Built for continuity.  
-October 2026 session.
+Updated December 2026.
